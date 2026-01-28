@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Your Future Quest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <div id="game-container">
+
+    <!-- SCREEN 1: INTRO -->
+    <section class="screen active" id="screen-intro">
+      <img src="assets/bg-intro.jpg" class="bg">
+      <h1>FIND YOUR FUTURE QUEST</h1>
+      <p>Play this 45‑second game to discover your Career Persona.</p>
+      <button onclick="nextScreen()">Start Your Quest ▶️</button>
+    </section>
+
+    <!-- QUESTION SCREENS -->
+    <section class="screen" id="screen-q1">
+      <img src="assets/bg-questions.jpg" class="bg">
+      <h2>You wake up wanting to start earning soon.<br>What do you do first?</h2>
+      <div class="options">
+        <div class="option" onclick="choose('analyst')">Check job apps</div>
+        <div class="option" onclick="choose('communicator')">Ask people for openings</div>
+        <div class="option" onclick="choose('builder')">Observe people at work</div>
+        <div class="option" onclick="choose('explorer')">Watch skill videos</div>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-q2">
+      <img src="assets/bg-questions.jpg" class="bg">
+      <h2>What makes you feel confident?</h2>
+      <div class="options">
+        <div class="option" onclick="choose('communicator')">Helping someone understand</div>
+        <div class="option" onclick="choose('builder')">Fixing or arranging things</div>
+        <div class="option" onclick="choose('communicator')">Being around people</div>
+        <div class="option" onclick="choose('explorer')">Trying new tools</div>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-q3">
+      <img src="assets/bg-questions.jpg" class="bg">
+      <h2>In a team, you usually…</h2>
+      <div class="options">
+        <div class="option" onclick="choose('analyst')">Plan things</div>
+        <div class="option" onclick="choose('communicator')">Motivate others</div>
+        <div class="option" onclick="choose('builder')">Do the hard tasks</div>
+        <div class="option" onclick="choose('explorer')">Find smart shortcuts</div>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-q4">
+      <img src="assets/bg-questions.jpg" class="bg">
+      <h2>Quick! Pick one:</h2>
+      <div class="options">
+        <div class="option" onclick="choose('communicator')">Retail Store</div>
+        <div class="option" onclick="choose('helper')">Hotel / Restaurant</div>
+        <div class="option" onclick="choose('builder')">Delivery & Logistics</div>
+        <div class="option" onclick="choose('analyst')">Office / Support</div>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-q5">
+      <img src="assets/bg-questions.jpg" class="bg">
+      <h2>Your biggest goal right now:</h2>
+      <div class="options">
+        <div class="option" onclick="choose('explorer')">Learn a skill</div>
+        <div class="option" onclick="choose('analyst')">Get a stable job</div>
+        <div class="option" onclick="choose('helper')">Support family income</div>
+        <div class="option" onclick="choose('explorer')">Explore careers</div>
+      </div>
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section class="screen" id="screen-result">
+      <img src="assets/bg-success.jpg" class="bg">
+      <h1 id="persona-title"></h1>
+      <img id="persona-img" class="persona-img">
+      <p id="persona-desc"></p>
+      <button onclick="showCTA()">See My Job Plan</button>
+    </section>
+
+    <!-- CTA SCREEN -->
+    <section class="screen" id="screen-cta">
+      <img src="assets/bg-success.jpg" class="bg">
+      <h1>Want a FREE job plan?</h1>
+      <p>Get a callback from a Magic Bus career coach!</p>
+      <a class="cta-button" href="#" target="_blank">Get My Job Plan 💛</a>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+``

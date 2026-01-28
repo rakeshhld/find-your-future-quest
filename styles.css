@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #000;
+  overflow: hidden;
+}
+
+.screen {
+  width: 100%;
+  height: 100vh;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+}
+
+.screen.active {
+  display: flex;
+}
+
+.bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+h1, h2 {
+  color: #fff;
+  text-shadow: 0 0 10px #000;
+}
+
+.options {
+  margin-top: 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.option {
+  background: rgba(0,0,0,0.5);
+  padding: 15px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  border: 1px solid #555;
+}
+
+button, .cta-button {
+  margin-top: 25px;
+  padding: 15px 20px;
+  background: #ffd600;
+  color: #000;
+  border-radius: 10px;
+  font-size: 20px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.persona-img {
+  width: 60%;
+  margin: 20px auto;
+}
